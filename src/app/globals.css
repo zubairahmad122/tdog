@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --font-unbounded: "Unbounded", sans-serif;
+  --font-mono: "Courier New", monospace;
+
+  /* Text Colors */
+  --text-primary: #000000;
+  --text-secondary: #777777;
+  --text-gradient: linear-gradient(
+          90deg,
+          #38A7EE 0%,
+          #1477B5 25%,
+          #B3E1FF 50.48%,
+          #1477B5 75.48%,
+          #B2E1FF 100%
+  );
+
+  /* Border Colors */
+  --border-primary: #B2E1FF;
+
+  /* Card Colors & Shadows */
+  --card-bg: #B2E1FF;
+  --card-shadow: 0px 0px 114px 0px #56B6F2;
+
+  /* Section / background gradients */
+  --section-bg: linear-gradient(
+          90deg,
+          #B2E1FF 0%,
+          #1477B5 50.29%,
+          #B2E1FF 100%
+  );
+
+  /* Footer Colors */
+  --footer-bg: #1E262B;
+  --footer-icon-shadow: 0px 0px 14px 0px #56B6F2B2;
+}
+
+/* Tailwind inline theme mapping */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --bg-card: var(--card-bg);
+  --font-sans: var(--font-unbounded);
+  --font-mono: var(--font-mono);
+}
+
+/* Body */
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-unbounded);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  width: 100%;
+}
+
+/* Example usage for gradients and shadows via classes */
+.text-gradient {
+  background: var(--text-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.shadow-primary {
+  box-shadow: 0px 0px 14px 0px #56B6F2B2;
+}
+
+.shadow-card {
+  box-shadow: var(--card-shadow);
+}
+
+.bg-section {
+  background: var(--section-bg);
+}
+
+.bg-card {
+  background: var(--card-bg);
+}
+
+.border-primary {
+  border: 1px solid var(--border-primary);
+}
+
+.gradient-bottom-border {
+  /* Set an initial transparent solid border. This is a fallback and provides the necessary border width. */
+  border-bottom: 1px solid transparent;
+
+  /* Define the border image using the linear gradient. */
+  border-image: linear-gradient(90deg, rgba(226, 226, 226, 0) 0%, #E2E2E2 50%, rgba(226, 226, 226, 0) 100%);
+
+  /* Specifies how the border image is sliced. A value of '1' means the image is used in its entirety. */
+  border-image-slice: 1;
+}
+
+.card-effect {
+  border: 1px solid var(--border-primary);
+  position: relative;
+  border-radius: 20px;
+  background: #fff;
+  transform: rotateY(-16deg) rotateX(-20deg);
+  box-shadow:
+          -5px 5px 0px 0px #607C8D,
+          -4px 4px 0px 0px #6E8EA1,
+          -3px 3px 0px 0px #7C9FB6,
+          -2px 2px 0px 0px #8AB1CA,
+          -1px 1px 0px 0px #97C3DE;
+}
+
+.card-effect.reverse {
+  transform: rotateY(16deg) rotateX(-20deg);
+  box-shadow:
+          4px 4px 0px 0px #638091,
+          3px 3px 0px 0px #7495AA,
+          2px 2px 0px 0px #84AAC2,
+          1px 1px 0px 0px #95BFDA;
+}
+
+
+.footer {
+  background: var(--footer-bg);
+  color: #ffffff;
+}
+
+.footer-icon {
+  box-shadow: var(--footer-icon-shadow);
+}
+
+/* Responsive breakpoint for 430px */
+@media (max-width: 430px) {
+  body {
+    max-width: 100%;
+    padding: 0 12px;
+  }
+}
