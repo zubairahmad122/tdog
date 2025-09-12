@@ -4,10 +4,9 @@ import  {PropsWithChildren} from "react";
 
 interface FeatureCardProps {
     title: string;
-    ideal?: boolean;
 }
 
-export function FeatureCard({ title, ideal = false, children }: PropsWithChildren<FeatureCardProps>) {
+export function FeatureCard({ title , children }: PropsWithChildren<FeatureCardProps>) {
     {
         return (
             <div
