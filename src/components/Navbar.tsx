@@ -1,9 +1,11 @@
-"use client";
-import { NAV_ITEMS } from "@/constants/index";
+
+'use client'
+
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
+import {NAV_ITEMS} from "@/constants";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -24,18 +26,18 @@ export default function Navbar() {
           </Link>
         </div>
 
-        {/* Desktop Menu */}
-        <nav className="hidden gap-10 md:flex">
-          {NAV_ITEMS.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="text-sm font-normal text-black hover:text-[#1477B5] transition-colors"
-            >
-              {item.label}
-            </Link>
-          ))}
-        </nav>
+                {/* Desktop Menu */}
+                <nav className="hidden gap-10 md:flex">
+                    {NAV_ITEMS.map((item : {label: string,href: string}) => (
+                        <Link
+                            key={item.href}
+                            href={item.href}
+                            className="text-sm font-normal text-black hover:text-[#1477B5] transition-colors"
+                        >
+                            {item.label}
+                        </Link>
+                    ))}
+                </nav>
 
         {/* CTA Button */}
         <Link
@@ -55,31 +57,30 @@ export default function Navbar() {
         </button>
       </div>
 
-      {/* Mobile Menu */}
-      {isOpen && (
-        <nav className="md:hidden border-t border-[#B2E1FF] bg-white px-4 py-3">
-          <ul className="flex flex-col gap-4">
-            {NAV_ITEMS.map((item) => (
-              <li key={item.href}>
-                <a
-                  href={item.href}
-                  className="block text-sm font-medium text-black hover:text-[#1477B5] transition-colors"
-                >
-                  {item.label}
-                </a>
-              </li>
-            ))}
-            <li>
-              <Link
-                href="/"
-                className="block rounded-full border border-[#B2E1FF] bg-white px-5 py-2 text-center text-sm font-medium text-black shadow-[0px_0px_14px_0px_#56B6F2B2] hover:bg-[#B2E1FF] hover:text-white transition"
-              >
-                BUY TDOG
-              </Link>
-            </li>
-          </ul>
-        </nav>
-      )}
-    </header>
-  );
+            {/* Mobile Menu */}
+            {isOpen && (
+                <nav className="md:hidden border-t border-[#B2E1FF] bg-white px-4 py-3">
+                    <ul className="flex flex-col gap-4">
+                        {NAV_ITEMS.map((item) => (
+                            <li key={item.href}>
+                                <a
+                                    href={item.href}
+                                    className="block text-sm font-medium text-black hover:text-[#1477B5] transition-colors"
+                                >
+                                    {item.label}
+                                </a>
+                            </li>
+                        ))}
+                        <li>
+                            <Link href="/"
+                                className="block rounded-full border border-[#B2E1FF] bg-white px-5 py-2 text-center text-sm font-medium text-black shadow-[0px_0px_14px_0px_#56B6F2B2] hover:bg-[#B2E1FF] hover:text-white transition"
+>
+                                BUY TDOG
+                            </Link>
+                        </li>
+                    </ul>
+                </nav>
+            )}
+        </header>
+    );
 }
