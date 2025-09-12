@@ -51,7 +51,8 @@ export default function Home() {
         />
       </section>
 
-      <WhyTdog />
+        <WhyTdog />
+   
     </>
   );
 }
