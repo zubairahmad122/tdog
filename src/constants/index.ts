@@ -2,15 +2,17 @@
 
 export type NavItem = {
     label: string;
-    href: string;
+    id: string;
 };
 
-export const NAV_ITEMS: { label: string; href: string }[] = [
-    { label: "Home", href: "/" },
-    { label: "About", href: "/#about" },
-    { label: "Roadmap", href: "/#roadmap" },
-    { label: "Contact", href: "/contact" },
+export const NAV_ITEMS: { label: string; id?: string; href?: string }[] = [
+    { label: "Home", id: "/" },
+    { label: "About", id: "about" },
+    { label: "Services", id: "services" },
+    { label: "Roadmap", id: "roadmap" },
+    { label: "Contact", id: "contact" },
 ];
+
 export const ROADMAP_DATA: { title: string; data: string; list: string[], step: number }[] = [
     {
         title: "Phase One",

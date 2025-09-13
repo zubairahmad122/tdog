@@ -1,4 +1,3 @@
-// components/StepCard.tsx
 import Image from "next/image";
 
 interface StepCardProps {
@@ -9,9 +8,8 @@ interface StepCardProps {
 
 export function StepCard({ title, date, list }: StepCardProps) {
     return (
-        <div className="relative bg-white border w-full border-primary flex flex-col items-center justify-center rounded-[20px] shadow-sm overflow-hidden">
-            {/* Top bar with paw icons */}
-            <div className="absolute top-0 left-0 px-4 py-1.5 flex items-center bg-[#B2E1FF] w-full rounded-t-[20px] gap-2">
+        <div className="relative flex flex-col items-center justify-center w-full bg-white border border-primary rounded-[20px] shadow-sm overflow-hidden">
+            <div className="absolute top-0 left-0 flex items-center w-full px-4 py-1.5 bg-[#B2E1FF] rounded-t-[20px] gap-2">
                 {[1, 2, 3].map((item) => (
                     <Image
                         key={item}
@@ -23,12 +21,11 @@ export function StepCard({ title, date, list }: StepCardProps) {
                 ))}
             </div>
 
-            {/* Card content */}
-            <div className="pt-10 flex flex-col h-full items-center text-center px-3 pb-5">
+            <div className="flex flex-col items-center w-full h-full px-3 pt-10 pb-5 text-center">
                 <h3 className="text-lg font-normal text-black">{title}</h3>
-                <p className="text-xs font-light  text-[#777777] mt-2 mb-2">{date}</p>
+                <p className="mt-2 mb-2 text-xs font-light text-[#777777]">{date}</p>
 
-                <ul className="list-disc font-light px-4  text-left space-y-3 text-black text-[14px]">
+                <ul className="px-4 text-left list-disc space-y-3 text-[14px] font-light text-black">
                     {list.map((item, idx) => (
                         <li key={idx}>{item}</li>
                     ))}

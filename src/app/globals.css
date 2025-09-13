@@ -45,11 +45,16 @@
   --bg-card: var(--card-bg);
   --font-sans: var(--font-unbounded);
   --font-mono: var(--font-mono);
-    --breakpoint-smm:  430px;
-    --breakpoint-xll:  1360px;
-    --breakpoint-lgg:  1160px;
+  --breakpoint-smm:  430px;
+  --breakpoint-xll:  1360px;
+  --breakpoint-lgg:  1160px;
 }
 
+
+
+html, body {
+  scroll-behavior: smooth;
+}
 
 /* Body */
 body {

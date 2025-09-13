@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function Footer() {
     return (
-        <footer className="bg-[#1E262B] text-white px-3 sm:px-6 lg:px-8 pb-3 pt-10 overflow-hidden">
+        <footer id="contact" className="bg-[#1E262B] text-white px-3 sm:px-6 lg:px-8 pb-3 pt-10 overflow-hidden">
             <div className="max-w-[920px] mx-auto flex flex-row items-center justify-between gap-8">
 
                 {/* Left logo + socials */}
@@ -23,11 +23,11 @@ export default function Footer() {
 
                     {/* Socials */}
                     <div className="flex flex-col items-start gap-2">
-                        <Link href="https://t.me/yourchannel" className="flex items-center justify-center gap-5  sm:-translate-x-2.5">
+                        <Link href="https://t.me/yourchannel" target="_blank" className="flex items-center justify-center gap-5  sm:-translate-x-2.5">
                             <Image src="/icons/telegram.svg" alt="Twitter" width={48} height={48} className="w-full max-w-[70px]" />
                             <p className="text-white text-sm font-normal">Telegram</p>
                         </Link>
-                        <Link href="https://twitter.com/yourprofile" className="flex items-center justify-center gap-5 sm:-translate-x-2.5">
+                        <Link href="https://x.com/tetherdog" target="_blank" className="flex items-center justify-center gap-5 sm:-translate-x-2.5">
                             <Image src="/icons/x.svg" alt="Twitter" width={48} height={48} className="w-full max-w-[70px] " />
                             <p className="text-white text-sm font-normal">Twitter</p>
                         </Link>
