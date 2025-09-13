@@ -27,7 +27,7 @@ export default function Footer() {
                             <Image src="/icons/telegram.svg" alt="Twitter" width={48} height={48} className="w-full max-w-[70px]" />
                             <p className="text-white text-sm font-normal">Telegram</p>
                         </Link>
-                        <Link href="https://x.com/tetherdog" target="_blank" className="flex items-center justify-center gap-5 sm:-translate-x-2.5">
+                        <Link href="http://x.com/tethedog" target="_blank" className="flex items-center justify-center gap-5 sm:-translate-x-2.5">
                             <Image src="/icons/x.svg" alt="Twitter" width={48} height={48} className="w-full max-w-[70px] " />
                             <p className="text-white text-sm font-normal">Twitter</p>
                         </Link>
@@ -36,10 +36,10 @@ export default function Footer() {
 
                 {/* Right nav links */}
                 <ul className="flex flex-col text-white gap-8 text-sm items-end font-light">
-                    <li><Link href="/home">Home</Link></li>
+                    <li><Link href="/#home">Home</Link></li>
                     <li><Link href="/#about">About us</Link></li>
                     <li><Link href="/#roadmap">Roadmap</Link></li>
-                    <li><Link href="/contact">Contact us</Link></li>
+                    <li><Link href="/#contact">Contact us</Link></li>
                 </ul>
             </div>
 
