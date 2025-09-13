@@ -9,23 +9,24 @@ import DoggySection from "@/components/DoggySection";
 export default function Home() {
   return (
     <>
-      <section className="bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover bg-center  sm:min-h-[629px] ">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-[35px] pb-10 sm:pb-[60px] lgg:pb-[100px] lgg:pt-[95px] lg:px-8">
-          <div className="flex items-center max-lgg:flex-col justify-center gap-5 xll::gap-11 ">
-            <div>
+      {/* <section className="bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover bg-center bg-red-500 flex items-center justify-center px-5"> */}
+      <section className=" bg-no-repeat bg-cover bg-center flex items-center justify-center px-[22px]">
+        <div className="max-w-7xl mx-auto pt-[35px] xl:pt-[95px] pb-[20px] sm:pb-[30px] xl:pb-[50px]">
+          <div className="flex items-center max-lgg:flex-col justify-center gap-2.5 xl:gap-11 ">
+            <div className="w-full max-w-[480px]">
               <Image
                 src="/images/home/monet1.png"
                 alt={"Home"}
                 width={480}
                 height={400}
-                className=" max-w-[304px] sm:max-w-[400px] xll:max-w-[480px] h-auto"
+                className="w-full aspect-square"
               />
             </div>
-            <div className="flex-1 flex max-lgg:max-w-[600px] items-center justify-center flex-col text-center">
-              <h1 className="text-gradient !leading-[1.1] text-6xl sm:text-7xl md:text-8xl xl:text-[130px]  font-normal">
+            <div className="flex-1 max-xl:max-w-[628px] flex items-center justify-center flex-col text-center w-fit">
+              <h1 className="text-gradient !leading-[1.1] text-6xl sm:text-7xl md:text-[110px] xl:text-[130px]  font-normal">
                 TetheDog{" "}
               </h1>
-              <h5 className="text-black  text-xl sm:text-4xl leading-[120%] font-normal mt-4 pb-6 ">
+              <h5 className="text-black  text-xl sm:text-4xl leading-[120%] font-normal mt-6 xl:mt-2.5 pb-4 xl:pb-6 ">
                 A Smart Hybrid of Token, Yield and Dollar Peg Economy
               </h5>
               <div className=" rounded-full border max-sm:w-full  border-primary max-h-12 flex items-center justify-center bg-white px-3 sm:px-10 py-4  text-[16px] font-normal text-black shadow-primary transition">
