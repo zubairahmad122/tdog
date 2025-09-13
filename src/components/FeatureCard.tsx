@@ -10,7 +10,7 @@ export function FeatureCard({ title , children }: PropsWithChildren<FeatureCardP
     {
         return (
             <div
-                className="relative bg-white border border-primary flex flex-col items-center justify-center rounded-[20px] shadow-sm overflow-hidden">
+                className="relative bg-white border min-w-[310px] flex-1 border-primary flex flex-col items-center justify-center rounded-[20px] shadow-sm overflow-hidden">
                 {/* Top bar with paw icons */}
                 <div
                     className="absolute top-0 left-0 px-4 py-1.5 flex items-center bg-[#B2E1FF] w-full rounded-t-[20px] gap-2">
@@ -26,9 +26,9 @@ export function FeatureCard({ title , children }: PropsWithChildren<FeatureCardP
                 </div>
 
                 {/* Card content */}
-                <div className="pt-10 flex flex-col   items-center text-center px-4">
+                <div className="pt-10 flex flex-col  h-full  items-center text-center px-0">
                     <h3 className="text-lg font-normal text-black">{title}</h3>
-                    <div>{children}</div>
+                    <div className="h-full">{children}</div>
                 </div>
             </div>
         );

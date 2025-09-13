@@ -3,6 +3,7 @@ import { Unbounded } from "next/font/google";
 import "./globals.css";
 import React from "react";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 const unbounded = Unbounded({
   variable: "--font-sans",
@@ -22,9 +23,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${unbounded.variable} antialiased`}>
+      <body className={`${unbounded.variable} antialiased` }>
         <Navbar />
         {children}
+      <Footer />
       </body>
     </html>
   );

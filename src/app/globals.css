@@ -45,7 +45,11 @@
   --bg-card: var(--card-bg);
   --font-sans: var(--font-unbounded);
   --font-mono: var(--font-mono);
+    --breakpoint-smm:  430px;
+    --breakpoint-xll:  1360px;
+    --breakpoint-lgg:  1160px;
 }
+
 
 /* Body */
 body {
@@ -54,7 +58,12 @@ body {
   font-family: var(--font-unbounded);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+    padding: 0;
   width: 100%;
+
+}
+.nav-open-bg{
+    background: rgba(178, 168, 168, 0.71);
 }
 
 /* Example usage for gradients and shadows via classes */
@@ -128,10 +137,3 @@ body {
   box-shadow: var(--footer-icon-shadow);
 }
 
-/* Responsive breakpoint for 430px */
-@media (max-width: 430px) {
-  body {
-    max-width: 100%;
-    padding: 0 12px;
-  }
-}
