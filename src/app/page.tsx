@@ -9,7 +9,7 @@ import DoggySection from "@/components/DoggySection";
 export default function Home() {
   return (
     <>
-      <section className="bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover bg-center  sm:min-h-[629px] ">
+      <section className="bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover bg-center bg-red-500  sm:min-h-[629px] ">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-[35px] pb-10 sm:pb-[60px] lgg:pb-[100px] lgg:pt-[95px] lg:px-8">
           <div className="flex items-center max-lgg:flex-col justify-center gap-5 xll::gap-11 ">
             <div>
@@ -22,10 +22,10 @@ export default function Home() {
               />
             </div>
             <div className="flex-1 flex max-lgg:max-w-[600px] items-center justify-center flex-col text-center">
-              <h1 className="text-gradient text-6xl sm:text-7xl md:text-8xl xl:text-[130px]  font-normal">
+              <h1 className="text-gradient !leading-[1.1] text-6xl sm:text-7xl md:text-8xl xl:text-[130px]  font-normal">
                 TetheDog{" "}
               </h1>
-              <h5 className="text-black  text-xl sm:text-4xl leading-[120%] font-normal my-6 ">
+              <h5 className="text-black  text-xl sm:text-4xl leading-[120%] font-normal mt-4 pb-6 ">
                 A Smart Hybrid of Token, Yield and Dollar Peg Economy
               </h5>
               <div className=" rounded-full border max-sm:w-full  border-primary max-h-12 flex items-center justify-center bg-white px-3 sm:px-10 py-4  text-[16px] font-normal text-black shadow-primary transition">
@@ -43,19 +43,19 @@ export default function Home() {
         <InfoCard
           text="TetheDOG (TDOG) is an innovative token on the Binance Smart Chain that merges USD peg, fixed income, and a growing reward system."
           image="/images/home/dog.png"
-          
+
 
         />
 
         <InfoCard
           text="Over time, the token “unlocks yield”, opening the way for passive income and exclusive earning programs."
           image="/images/home/laptop.png"
-          
+
           reverse
         />
       </section>
 
-        <WhyTdog />
+      <WhyTdog />
 
       <IdealTool />
       <RoadMap />
@@ -74,12 +74,12 @@ export default function Home() {
 
               <div className='pt-10'>
 
-              <div className='flex items-center  gap-3'>
-                <div className='min-w-8 min-h-8 rounded-full bg-white shadow-primary flex items-center justify-center'>
-                  <p className='text-gradient'>1</p>
+                <div className='flex items-center  gap-3'>
+                  <div className='min-w-8 min-h-8 rounded-full bg-white shadow-primary flex items-center justify-center'>
+                    <p className='text-gradient'>1</p>
+                  </div>
+                  <p className='font-light text-black'>Value fixed from one US dollar</p>
                 </div>
-                <p className='font-light text-black'>Value fixed from one US dollar</p>
-              </div>
                 <div className='flex items-center my-3 md:my-6 gap-3'>
                   <div className='min-w-8 min-h-8 rounded-full bg-white shadow-primary flex items-center justify-center'>
                     <p className='text-gradient'>2</p>

@@ -11,11 +11,10 @@ export default function Navbar() {
 
     return (
         <header
-            className={`w-full border-b gradient-bottom-border transition-colors duration-300 ${
-                isOpen ? "bg-white/70  rounded-b-[20px]" : "bg-white"
-            }`}
+            className={`w-full border-b gradient-bottom-border transition-colors duration-300 ${isOpen ? "bg-white/70  rounded-b-[20px]" : "bg-white"
+                }`}
         >
-            <div className="flex mx-auto max-w-7xl items-center justify-between px-4 max-h-[105px] py-5">
+            <div className="flex mx-auto max-w-7xl items-center justify-between px-4 sm:px-[28px] xl:px-0 h-[105px]">
                 {/* Logo */}
                 <div className="flex items-center gap-2">
                     <Link href="/">
@@ -58,29 +57,26 @@ export default function Navbar() {
                 >
                     {/* Smooth icon transition */}
                     <span
-                        className={`absolute transition-all duration-300 ${
-                            isOpen ? "opacity-0 rotate-90 scale-75" : "opacity-100 scale-100"
-                        }`}
+                        className={`absolute transition-all duration-300 ${isOpen ? "opacity-0 rotate-90 scale-75" : "opacity-100 scale-100"
+                            }`}
                     >
-            <Menu size={26} />
-          </span>
+                        <Menu size={26} />
+                    </span>
                     <span
-                        className={`absolute transition-all duration-300 ${
-                            isOpen ? "opacity-100 rotate-0 scale-100" : "opacity-0 -rotate-90 scale-75"
-                        }`}
+                        className={`absolute transition-all duration-300 ${isOpen ? "opacity-100 rotate-0 scale-100" : "opacity-0 -rotate-90 scale-75"
+                            }`}
                     >
-            <X size={26} />
-          </span>
+                        <X size={26} />
+                    </span>
                 </button>
             </div>
 
             {/* Mobile Menu */}
             <div
-                className={`fixed top-[105px] left-0 right-0 z-50 md:hidden transition-all duration-500 ${
-                    isOpen
-                        ? "opacity-100 translate-y-0"
-                        : "opacity-0 -translate-y-5 pointer-events-none"
-                }`}
+                className={`fixed top-[105px] left-0 right-0 z-50 md:hidden transition-all duration-500 ${isOpen
+                    ? "opacity-100 translate-y-0"
+                    : "opacity-0 -translate-y-5 pointer-events-none"
+                    }`}
             >
                 <nav className="border-t gradient-bottom-border bg-white/70 backdrop-blur-xl px-4 py-6 shadow-lg rounded-b-[20px]">
                     <ul className="flex flex-col items-center justify-center gap-8">
