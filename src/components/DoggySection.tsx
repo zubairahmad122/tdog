@@ -3,12 +3,12 @@ import Image from "next/image";
 
 export default function DoggySection() {
     return (
-        <section className=" px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
-            <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-10">
+        <section className=" px-4 sm:px-8 xl:px-0 pt-[20px] pb-[40px] sm:pt-[30px] sm:pb-[60px] xl:pt-[50px] xl:pb-[100px] w-full">
+            <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-[30px] xl:gap-10">
 
                 {/* Left content */}
                 <div className="flex-1 max-w-[560px]">
-                    <h2 className="text-black text-[28px] sm:text-[36px] font-medium leading-[120%] ">
+                    <h2 className="text-black text-[28px] max-sm:tracking-tighter sm:text-[36px] font-medium leading-[120%] ">
                         Join the TDOG revolution!
                     </h2>
                     <p className=" sm:text-lg font-thin text-[#777777] leading-[140%] my-5">
@@ -36,7 +36,7 @@ export default function DoggySection() {
 
 
                             <ul className="list-disc font-light px-4  text-left space-y-3 text-black text-[14px]">
-                                {["Buy TDOG – for fast and reliable transfers","Stake and join exclusive reward campaigns","Become part of the system – shape the future together!"].map((item,index, ) => (
+                                {["Buy TDOG – for fast and reliable transfers", "Stake and join exclusive reward campaigns", "Become part of the system – shape the future together!"].map((item, index,) => (
                                     <li key={index}>{item}</li>
                                 ))}
                             </ul>
@@ -56,7 +56,7 @@ export default function DoggySection() {
                         height={464}
                         className=" max-w-full sm:max-w-[464px] h-auto"
                     />
-                    <div className=" rounded-full border max-sm:w-full  border-primary max-h-12 flex items-center justify-center bg-white px-3 sm:px-10 py-4 max-w-[447px] text-xs smm:text-[16px] font-normal text-black shadow-primary transition">
+                    <div className=" rounded-full border max-sm:w-full max-sm:mt-2  border-primary max-h-12 flex items-center justify-center bg-white px-3 sm:px-10 py-4 max-w-[447px] text-xs smm:text-[16px] font-normal text-black shadow-primary transition">
                         The system is ready to grow. Are you?
                     </div>
                 </div>

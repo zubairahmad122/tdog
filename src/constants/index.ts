@@ -1,17 +1,17 @@
 // src/constants/navItems.ts
 
 export type NavItem = {
-  label: string;
-  href: string;
+    label: string;
+    href: string;
 };
 
 export const NAV_ITEMS: { label: string; href: string }[] = [
     { label: "Home", href: "/" },
-    { label: "About", href: "/about" },
-    { label: "Services", href: "/services" },
+    { label: "About", href: "/#about" },
+    { label: "Roadmap", href: "/#roadmap" },
     { label: "Contact", href: "/contact" },
 ];
-export const ROADMAP_DATA: { title: string; data: string; list: string[],step:number }[] = [
+export const ROADMAP_DATA: { title: string; data: string; list: string[], step: number }[] = [
     {
         title: "Phase One",
         data: "(July–September 2023)",
@@ -21,7 +21,7 @@ export const ROADMAP_DATA: { title: string; data: string; list: string[],step:nu
             "Pegged value starts from one USD",
             "Wallet integration",
         ],
-        step:1,
+        step: 1,
     },
     {
         title: "Phase Two",
@@ -31,7 +31,7 @@ export const ROADMAP_DATA: { title: string; data: string; list: string[],step:nu
             "Launch of first staking pools",
             "Creation of Holder Club",
         ],
-        step:2
+        step: 2
     },
     {
         title: "Phase Three",
@@ -40,7 +40,7 @@ export const ROADMAP_DATA: { title: string; data: string; list: string[],step:nu
             "Market expansion",
             "NFT + farming campaigns",
             "Partnerships with DeFi protocols",
-            ],
-        step:3,
+        ],
+        step: 3,
     },
 ]

@@ -4,6 +4,7 @@ import Image from "next/image";
 interface InfoCardProps {
   text: string;
   image: string;
+  classNameImg?: string;
   reverse?: boolean;
 
 }
@@ -11,18 +12,18 @@ interface InfoCardProps {
 export default function InfoCard({
   text,
   image,
-
+  classNameImg,
   reverse = false,
 }: InfoCardProps) {
   return (
     <div
-      className={`max-w-7xl mx-auto px-4 sm:px-10 lgg:px-[153px] py-1 sm:py-5 flex flex-col-reverse justify-center lg:flex-row items-center gap-5 sm:gap-[100px] ${reverse ? "lg:flex-row-reverse" : ""
+      className={`mx-auto flex  flex-col-reverse justify-center lg:flex-row items-center gap-5 sm:gap-[86pxl: xl:gap-[100px] ${reverse ? "lg:flex-row-reverse" : ""
         }`}
     >
       {/* Card */}
       <div className="relative max-md:px-10">
         <div
-          className={`card-effect px-5 ssm:px-6 sm:px-8 md:px-12 py-6 max-w-[556px] ${reverse ? "reverse" : ""
+          className={`card-effect px-5 ssm:px-6 sm:px-8 md:px-12 py-6 max-w-[309px] sm:max-w-[556px] ${reverse ? "reverse" : ""
             }`}
         >
           {/* Top bar with paw icons */}
@@ -38,7 +39,7 @@ export default function InfoCard({
             ))}
           </div>
 
-          <p className="ssm:text-lg sm:text-2xl md:border-l-[3px] md:border-[#B2E1FF] md:pl-3 font-normal mt-5 text-black leading-[140%]">
+          <p className="ssm:text-lg  sm:text-2xl md:border-l-[3px] md:border-[#B2E1FF] md:pl-3 font-normal mt-5 text-black leading-[140%]">
             {text}
           </p>
         </div>
@@ -53,7 +54,7 @@ export default function InfoCard({
             alt="illustration"
             width={1000}
             height={1000}
-            className={`w-auto`}
+            className={`w-auto ${classNameImg}`}
 
           />
 

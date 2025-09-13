@@ -84,6 +84,7 @@ export default function Navbar() {
                             <li key={item.href}>
                                 <Link
                                     href={item.href}
+                                    onClick={() => setIsOpen(false)}
                                     className="block text-base font-medium text-black hover:text-[#1477B5] transition-colors"
                                 >
                                     {item.label}

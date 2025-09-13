@@ -9,8 +9,7 @@ import DoggySection from "@/components/DoggySection";
 export default function Home() {
   return (
     <>
-      {/* <section className="bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover bg-center bg-red-500 flex items-center justify-center px-5"> */}
-      <section className=" bg-no-repeat bg-cover bg-center flex items-center justify-center px-[22px]">
+      <section className="bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover bg-center flex items-center justify-center px-[22px]">
         <div className="max-w-7xl mx-auto pt-[35px] xl:pt-[95px] pb-[20px] sm:pb-[30px] xl:pb-[50px]">
           <div className="flex items-center max-lgg:flex-col justify-center gap-2.5 xl:gap-11 ">
             <div className="w-full max-w-[480px]">
@@ -37,71 +36,74 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover mt-2 bg-center ">
-        <h2 className="text-black text-center px-4 text-[32px] font-medium leading-[120%] mb-5">
+      <section id="about" className="scroll-mt-10 bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover  px-4 lg:px-8 xl:px-4 py-[20px] sm:py-[30px] xl:py-[50px] bg-center ">
+        <h2 className="text-black text-center text-[32px] font-medium leading-[120%]">
           Stability. Yield. Exclusive.
         </h2>
-        <InfoCard
-          text="TetheDOG (TDOG) is an innovative token on the Binance Smart Chain that merges USD peg, fixed income, and a growing reward system."
-          image="/images/home/dog.png"
+        <div className="w-full max-w-7xl flex flex-col gap-5 mt-5 mx-auto">
+          <InfoCard
+            text="TetheDOG (TDOG) is an innovative token on the Binance Smart Chain that merges USD peg, fixed income, and a growing reward system."
+            image="/images/home/dog.png"
+            classNameImg="max-sm:max-w-[229px]"
+          />
 
-
-        />
-
-        <InfoCard
-          text="Over time, the token “unlocks yield”, opening the way for passive income and exclusive earning programs."
-          image="/images/home/laptop.png"
-
-          reverse
-        />
+          <InfoCard
+            text="Over time, the token “unlocks yield”, opening the way for passive income and exclusive earning programs."
+            image="/images/home/laptop.png"
+            reverse
+            classNameImg="max-sm:max-w-[286px]"
+          />
+        </div>
       </section>
 
       <WhyTdog />
 
       <IdealTool />
       <RoadMap />
-      <section className=" bg-section  px-[16px] sm:px-6 lg:px-8  pt-10 pb-10 md:py-20">
-        <div className='max-w-7xl mx-auto'>
-          <div className='bg-card max-w-[938px] mx-auto shadow-card rounded-[20px] py-5 px-3 sm:px-10'>
+      <div className="flex items-center justify-center w-full py-[20px] sm:py-[30px] xl:py-[50px]">
+        <section className="w-full bg-section  px-[16px] sm:px-8 xl:px-0  py-[40px] sm:py-[30px] xl:py-[50px]">
+          <div className='max-w-7xl mx-auto w-full '>
+            <div className='bg-card max-w-[860px] xl:max-w-[938px] w-full mx-auto shadow-card rounded-[20px] py-5 px-3 sm:px-10'>
 
-            <h2 className="text-black text-center px-4 text-[26px] smm:text-[32px] font-medium leading-[120%] mb-5">
-              Unique features of TDOG
-            </h2>
+              <h2 className="text-black text-center sm:px-4 text-[26px] smm:text-[32px] max-sm:tracking-tighter font-medium leading-[120%] mb-4 sm:mb-0 xl:mb-5">
+                Unique features of TDOG
+              </h2>
 
-            <div className='flex max-md:flex-col max-md:items-center justify-center gap-2 lgg:gap-[60px]'>
-              <div>
-                <Image src='/images/home/diamond.png' alt="diamond" width={400} height={300} className="max-w-[430px] object-cover h-auto" />
-              </div>
-
-              <div className='pt-10'>
-
-                <div className='flex items-center  gap-3'>
-                  <div className='min-w-8 min-h-8 rounded-full bg-white shadow-primary flex items-center justify-center'>
-                    <p className='text-gradient'>1</p>
-                  </div>
-                  <p className='font-light text-black'>Value fixed from one US dollar</p>
+              <div className='flex max-md:flex-col max-md:items-center justify-center gap-2 lg:gap-0 xl:gap-[60px]'>
+                <div>
+                  <Image src='/images/home/diamond.png' alt="diamond" width={400} height={300} className="max-w-[380px] sm:max-w-[400px] object-cover h-auto" />
                 </div>
-                <div className='flex items-center my-3 md:my-6 gap-3'>
-                  <div className='min-w-8 min-h-8 rounded-full bg-white shadow-primary flex items-center justify-center'>
-                    <p className='text-gradient'>2</p>
+
+                <div className='flex flex-col items-start max-sm:mt-5 gap-3 justify-center'>
+                  <div className='flex items-center  gap-3'>
+                    <div className='min-w-8 min-h-8 rounded-full bg-white shadow-primary flex items-center justify-center'>
+                      <p className='text-gradient'>1</p>
+                    </div>
+                    <p className='font-light text-black'>Value fixed from one US dollar</p>
                   </div>
-                  <p className='font-light text-black'>VYield ecosystem – exclusive reward pools for holders</p>
-                </div>
-                <div className='flex items-center gap-3'>
-                  <div className='min-w-8 min-h-8 rounded-full bg-white shadow-primary flex items-center justify-center'>
-                    <p className='text-gradient'>1</p>
+                  <div className='flex items-center gap-3'>
+                    <div className='min-w-8 min-h-8 rounded-full bg-white shadow-primary flex items-center justify-center'>
+                      <p className='text-gradient'>2</p>
+                    </div>
+                    <p className='font-light text-black'>VYield ecosystem – exclusive reward pools for holders</p>
                   </div>
-                  <p className='font-light text-black'>BSC benefits – fast speed, low fees</p>
+                  <div className='flex items-center gap-3'>
+                    <div className='min-w-8 min-h-8 rounded-full bg-white shadow-primary flex items-center justify-center'>
+                      <p className='text-gradient'>1</p>
+                    </div>
+                    <p className='font-light text-black'>BSC benefits – fast speed, low fees</p>
+                  </div>
                 </div>
+
               </div>
 
             </div>
 
+
           </div>
+        </section>
+      </div>
 
-
-        </div>
-      </section>
 
       <DoggySection />
 

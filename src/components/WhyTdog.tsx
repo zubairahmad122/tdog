@@ -3,8 +3,8 @@ import { FeatureCard } from "./FeatureCard";
 
 export default function WhyTdog() {
   return (
-    <div className="px-[16px] sm:px-6 lg:px-8 w-full flex items-center justify-center flex-col">
-      <section className="max-w-7xl mx-auto py-10 md:py-20 w-full">
+    <div className="px-4 sm:px-8 xl:px-0 w-full flex items-center justify-center flex-col">
+      <section className="max-w-7xl mx-auto py-[20px] sm:py-[30px] xl:py-[50px] w-full">
         {/* Section heading */}
         <div className="flex flex-col items-center text-center gap-3  mb-10 sm:mb-10">
           <h2 className="text-black text-center text-[26px] smm:text-[32px] font-medium leading-[120%]">
@@ -17,7 +17,7 @@ export default function WhyTdog() {
         </div>
 
         {/* Horizontal scroll cards */}
-        <div className="flex  lg:justify-center  items-stretch gap-10 overflow-x-auto scrollbar-hide snap-x snap-mandatory">
+        <div className="flex  lg:justify-center  items-stretch gap-5 xl:gap-10 max-xl:overflow-x-auto scrollbar-hide snap-x snap-mandatory">
           <FeatureCard title="The safest peg to USD">
             <Image
               src="/images/home/iphone.png"
