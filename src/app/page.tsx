@@ -43,16 +43,14 @@ export default function Home() {
         <InfoCard
           text="TetheDOG (TDOG) is an innovative token on the Binance Smart Chain that merges USD peg, fixed income, and a growing reward system."
           image="/images/home/dog.png"
-          imgSize={294}
-          imgSmSize={228}
+          
 
         />
 
         <InfoCard
           text="Over time, the token “unlocks yield”, opening the way for passive income and exclusive earning programs."
           image="/images/home/laptop.png"
-          imgSize={399}
-          imgSmSize={286}
+          
           reverse
         />
       </section>

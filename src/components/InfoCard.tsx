@@ -4,16 +4,14 @@ import Image from "next/image";
 interface InfoCardProps {
   text: string;
   image: string;
-  imgSize: number;     // Desktop size (px)
   reverse?: boolean;
-  imgSmSize?: number;  // Mobile size (px)
+ 
 }
 
 export default function InfoCard({
                                    text,
                                    image,
-                                   imgSize,
-                                   imgSmSize,
+                                   
                                    reverse = false,
                                  }: InfoCardProps) {
   return (
