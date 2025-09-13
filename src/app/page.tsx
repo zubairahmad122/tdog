@@ -9,7 +9,7 @@ import DoggySection from "@/components/DoggySection";
 export default function Home() {
   return (
     <>
-      <section className="bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover bg-center bg-red-500  sm:min-h-[629px] ">
+      <section className="bg-[url('/images/home/hero-section-bg.png')] bg-no-repeat bg-cover bg-center  sm:min-h-[629px] ">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-[35px] pb-10 sm:pb-[60px] lgg:pb-[100px] lgg:pt-[95px] lg:px-8">
           <div className="flex items-center max-lgg:flex-col justify-center gap-5 xll::gap-11 ">
             <div>
